@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telco Churn Analysis | Swarnim Siddharth</title>
+    <link rel="stylesheet" href="case-study.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@500;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="case-header">
+            <a href="index.html" class="back-link">← Back to Portfolio</a>
+            <h1 class="case-title">The "Retention <br>Cliff" Analysis</h1>
+            <p class="case-subtitle">Telco Customer Churn Behavioral Deep-Dive</p>
+        </header>
+
+        <img src="assets/churn_premium.png" alt="Telco Churn Infographic" class="feature-image reveal">
+
+        <section class="glass reveal">
+            <h2 class="delay-1">Executive Summary</h2>
+            <p class="delay-2">Based on an industry-standard dataset of **7,043 customers**, this analysis identifies the precise behavioral triggers that lead to subscription cancellation. By segmenting customers by contract type, tenure, and service tier, we've identified a massive **53% churn risk** in specific cohorts, providing a roadmap for proactive retention strategy.</p>
+            
+            <div class="stats-grid">
+                <div class="stat-item delay-3">
+                    <span class="stat-value">25.2%</span>
+                    <span class="stat-label">Global Churn Rate</span>
+                </div>
+                <div class="stat-item delay-4">
+                    <span class="stat-value">53.1%</span>
+                    <span class="stat-label">M2M Churn Delta</span>
+                </div>
+                <div class="stat-item delay-5">
+                    <span class="stat-value">29.2m</span>
+                    <span class="stat-label">Avg Churn Tenure</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="glass reveal">
+            <h2>The Contractual Elasticity</h2>
+            <p>Analysis confirms that the **Month-to-Month** contract model is the primary driver of attrition. Customers without fixed-term commitments are **5x more likely** to churn than those on two-year plans.</p>
+            <div class="insight-card">
+                <h4>Primary Determinant</h4>
+                <p>Month-to-Month Churn: 53.1% | Global Average: 25.2%. Switching customers to term contracts is the highest-impact retention lever.</p>
+            </div>
+        </section>
+
+        <section class="glass reveal">
+            <h2>Service-Level Attrition</h2>
+            <p>Interestingly, high-tier **Fiber Optic** customers exhibit a **39.2% churn rate**, significantly higher than DSL users. This suggests that price sensitivity or service stability issues are more prevalent in the premium segments.</p>
+            <p>Retained customers typically maintain a tenure of **37.8 months**, whereas the most vulnerable segment leaves at the **29.2-month** mark, defining a critical "Retention Window" for loyalty programs.</p>
+        </section>
+
+        <section class="glass reveal">
+            <h2>Strategic Takeaways</h2>
+            <p>1. <strong>Term-Conversion Incentives:</strong> Target M2M customers with 1-year contract discounts to stabilize revenue floors.</p>
+            <p>2. <strong>Premium Service Audit:</strong> Investigate Fiber-Optic stability to protect high-ARPU (Average Revenue Per User) customers from attrition.</p>
+            <p>3. <strong>Lifecycle Triggers:</strong> Implement automated "Loyalty Check-ins" at the 24-month mark to counteract the 29-month churn cliff.</p>
+        </section>
+
+        <footer style="text-align: center; padding: 4rem 0; border-top: 1px solid var(--glass-border);">
+            <div style="margin-bottom: 2rem;">
+                <a href="https://www.linkedin.com/in/swarnim-siddharth/" target="_blank" rel="noopener" class="social-link glass">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    Discuss on LinkedIn
+                </a>
+            </div>
+            <a href="index.html" class="back-link">Return to Home</a>
+        </footer>
+    </div>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

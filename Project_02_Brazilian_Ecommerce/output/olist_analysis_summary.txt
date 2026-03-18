@@ -1,0 +1,12 @@
+Brazilian E-Commerce (Olist) Analysis Summary
+============================================
+
+Total Transactions: 99,441
+Average Delivery Time: 12.09 days
+Average Review Score: 4.09 / 5.0
+On-Time Delivery Rate: 91.89%
+
+Strategic Insights:
+1. Logistics Impact: Review scores drop significantly as delivery time exceeds 15 days, indicating a critical SLA threshold.
+2. Regional Dominance: São Paulo (SP) accounts for the largest order volume, followed by Minas Gerais (MG).
+3. Fulfillment Efficiency: The high on-time delivery rate (91.89%) suggests robust carrier performance despite long tail-end delays.

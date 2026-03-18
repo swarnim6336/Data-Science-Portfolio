@@ -1,0 +1,18 @@
+Titanic Survival Analysis Summary
+=================================
+
+Total Passengers Analyzed: 891
+Overall Survival Rate: 38.38%
+
+Gender Insights:
+- Female Survival Rate: 74.2%
+- Male Survival Rate: 18.89%
+
+Class Insights:
+- 1st Class Survival: 62.96%
+- 2nd Class Survival: 47.28%
+- 3rd Class Survival: 24.24%
+
+Key Interaction:
+The 'Women and Children First' policy is clearly visible, but social class served as a powerful secondary filter.
+1st Class females had a near-certain survival probability, while 3rd class males faced the lowest survival rates.

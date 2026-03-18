@@ -1,0 +1,5 @@
+Global Churn Rate: 25.20%
+Month-to-Month Churn Rate: 53.10%
+Fiber Optic Churn Rate: 39.17%
+Avg Tenure (Churn): 29.2 months
+Avg Tenure (Retained): 37.8 months

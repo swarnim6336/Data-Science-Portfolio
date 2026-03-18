@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titanic Survival Analysis | Swarnim Siddharth</title>
+    <link rel="stylesheet" href="case-study.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@500;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="case-header">
+            <a href="index.html" class="back-link">← Back to Portfolio</a>
+            <h1 class="case-title">Socio-Economic <br>Survival Filters</h1>
+            <p class="case-subtitle">Titanic Behavioral Deep-Dive</p>
+        </header>
+
+        <img src="assets/titanic_premium.png" alt="Titanic Survival Infographic" class="feature-image reveal">
+
+        <section class="glass reveal">
+            <h2 class="delay-1">Executive Summary</h2>
+            <p class="delay-2">This study performs a deep-dive analysis into the Titanic passenger manifest to identify the key determinants of survival. Beyond simple demographics, we explore the interaction between social class (Socio-Economic Status), age, and cabin location to uncover hidden survival patterns. The goal was to quantify how "Social Capital" functioned as a literal life-saving multiplier during a global maritime crisis.</p>
+            
+            <div class="stats-grid">
+                <div class="stat-item delay-3">
+                    <span class="stat-value">38.4%</span>
+                    <span class="stat-label">Global Survival Rate</span>
+                </div>
+                <div class="stat-item delay-4">
+                    <span class="stat-value">4.0x</span>
+                    <span class="stat-label">Gender Survival Gap</span>
+                </div>
+                <div class="stat-item delay-5">
+                    <span class="stat-value">2.5x</span>
+                    <span class="stat-label">Class Privilege Delta</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="glass reveal">
+            <h2>The "Gender Gap" Policy</h2>
+            <p>Analysis confirms that the "Women and Children First" policy was the primary filter for survival. However, our segment analysis reveals that this policy was not applied uniformly across classes.</p>
+            <div class="insight-card">
+                <h4>Primary Determinant</h4>
+                <p>Female Survival Rate: 74.2% | Male Survival Rate: 18.9%. Being female increased survival probability by over 300% across the entire dataset.</p>
+            </div>
+        </section>
+
+        <section class="glass reveal">
+            <h2>Class Stratification</h2>
+            <p>Access to lifeboats was strongly correlated with passenger class. 1st Class passengers enjoyed a 63% survival rate, compared to just 24% for 3rd Class. This suggests that physical proximity to the deck and socio-economic status acted as critical multipliers.</p>
+            <p>A 1st-class female had a near-certain chance of survival (>95%), whereas 3rd-class females faced significantly higher risks (~50%), effectively showing that class could override gender protocols in extreme scenarios.</p>
+        </section>
+
+        <section class="glass reveal">
+            <h2>Strategic Takeaways</h2>
+            <p>1. <strong>Systemic Policy Enforcement:</strong> Policies are rarely applied in a vacuum; they are mitigated by existing social structures.</p>
+            <p>2. <strong>Structural Disadvantage:</strong> 3rd-class males suffered the most, highlighting the combined impact of gender and physical deck architecture.</p>
+            <p>3. <strong>The "Social Capital" Multiplier:</strong> In crisis management, socio-economic status acts as a speed-multiplier for resource access.</p>
+        </section>
+
+        <footer style="text-align: center; padding: 4rem 0; border-top: 1px solid var(--glass-border);">
+            <div style="margin-bottom: 2rem;">
+                <a href="https://www.linkedin.com/in/swarnim-siddharth/" target="_blank" rel="noopener" class="social-link glass">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    Discuss on LinkedIn
+                </a>
+            </div>
+            <a href="index.html" class="back-link">Return to Home</a>
+        </footer>
+    </div>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

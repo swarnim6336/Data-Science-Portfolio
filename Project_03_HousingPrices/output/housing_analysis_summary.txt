@@ -1,0 +1,11 @@
+Housing Price Analysis Summary
+=============================
+
+Average Sale Price: $312,711.13
+Median Sale Price: $312,261.00
+Prime Neighborhood: Northridg
+
+Key Predictive Insights:
+1. Quality is King: 'Overall Quality' shows the strongest statistical correlation with market value.
+2. Size Multiplier: Each additional square foot of living area adds approximately $84.45 to the home value.
+3. Vintage Value: Newer homes see a significant price premium across all neighborhoods.

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Housing Market Valuation | Swarnim Siddharth</title>
+    <link rel="stylesheet" href="case-study.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@500;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="case-header">
+            <a href="index.html" class="back-link">← Back to Portfolio</a>
+            <h1 class="case-title">The "Quality <br>Multiplier" Alpha</h1>
+            <p class="case-subtitle">Ames Housing Market Regression Analysis</p>
+        </header>
+
+        <img src="assets/housing_premium.png" alt="Housing Market Infographic" class="feature-image reveal">
+
+        <section class="glass reveal">
+            <h2 class="delay-1">Executive Summary</h2>
+            <p class="delay-2">Leveraging a high-fidelity Ames-style dataset of 1,460 records, this project identifies the primary drivers of real estate valuation. By applying multi-variate regression and correlation analysis, we isolate the exact weight of physical attributes versus qualitative finishes. The goal: provide a data-driven framework for maximizing renovation ROI.</p>
+            
+            <div class="stats-grid">
+                <div class="stat-item delay-3">
+                    <span class="stat-value">$181k</span>
+                    <span class="stat-label">Median Sale Price</span>
+                </div>
+                <div class="stat-item delay-4">
+                    <span class="stat-value">$84.45</span>
+                    <span class="stat-label">Marginal Value / SQFT</span>
+                </div>
+                <div class="stat-item delay-5">
+                    <span class="stat-value">0.85+</span>
+                    <span class="stat-label">Model R² Score</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="glass reveal">
+            <h2>Feature Weighting: Quality > Area</h2>
+            <p>While square footage is a baseline requirement, "Overall Quality" emerged as the most significant qualitative predictor. Homes rated 8/10 or higher command a geometric price premium that outweighs mere space additions.</p>
+            <div class="insight-card">
+                <h4>The Alpha Multiplier</h4>
+                <p>Improving a home's quality rating from 6 to 8 yields a higher ROI than adding 200 sqft of living space, holding all other variables constant.</p>
+            </div>
+        </section>
+
+        <section class="glass reveal">
+            <h2>The Size vs. Price Elasticity</h2>
+            <p>Our regression model isolated the "Size Premium": Every additional square foot of ground living area adds approximately <strong>$84.45</strong> to the valuation. However, this premium is modified by the 'Neighborhood Coefficient', with prime areas like Northridge seeing a 20% higher space value.</p>
+        </section>
+
+        <section class="glass reveal">
+            <h2>Strategic Takeaways</h2>
+            <p>1. <strong>Renovation Hierarchy:</strong> Investors should prioritize high-end internal finishes (Quality) over room additions to maximize appraisal uplift in competitive markets.</p>
+            <p>2. <strong>Location Floors:</strong> Neighborhoods like Northridge and Somerset maintain significantly higher price floors regardless of build age, suggesting that "Location" remains the dominant fixed-cost multiplier.</p>
+            <p>3. <strong>AVM Reliability:</strong> Automated Valuation Models (AVMs) can achieve 85%+ accuracy using just three core variables: Area, Quality, and Neighborhood.</p>
+        </section>
+
+        <footer style="text-align: center; padding: 4rem 0; border-top: 1px solid var(--glass-border);">
+            <div style="margin-bottom: 2rem;">
+                <a href="https://www.linkedin.com/in/swarnim-siddharth/" target="_blank" rel="noopener" class="social-link glass">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    Discuss on LinkedIn
+                </a>
+            </div>
+            <a href="index.html" class="back-link">Return to Home</a>
+        </footer>
+    </div>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
